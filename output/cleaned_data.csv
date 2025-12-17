@@ -1,0 +1,6 @@
+Name,Age,Department,Salary,Email,Join_Date,Join_Month,Join_Year,Join_Day_Name
+Alice,25,hr,5000.0,alice@gmail.com,2023-01-12,1,2023,Thursday
+Bob,20,it,6000.0,bob@yahoo.com,2022-03-05,3,2022,Saturday
+Charlie,30,finance,5250.0,charlie@company.org,2021-07-20,7,2021,Tuesday
+Dave,30,marketing,4500.0,dave@hotmail.com,2024-02-01,2,2024,Thursday
+Eve,45,hr,5500.0,eve@outlook.com,2023-11-15,11,2023,Wednesday
