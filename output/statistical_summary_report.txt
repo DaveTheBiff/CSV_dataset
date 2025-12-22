@@ -1,0 +1,15 @@
+Statistical Summary Report
+==========================
+
+         Name        Age Department       Salary            Email   Join_Date
+count       5   5.000000          5     5.000000                5           5
+unique      5        NaN          4          NaN                5           5
+top     Alice        NaN         hr          NaN  alice@gmail.com  2023-01-12
+freq        1        NaN          2          NaN                1           1
+mean      NaN  30.000000        NaN  5258.400000              NaN         NaN
+std       NaN   9.354143        NaN   559.332459              NaN         NaN
+min       NaN  20.000000        NaN  4500.000000              NaN         NaN
+25%       NaN  25.000000        NaN  5000.000000              NaN         NaN
+50%       NaN  30.000000        NaN  5292.000000              NaN         NaN
+75%       NaN  30.000000        NaN  5500.000000              NaN         NaN
+max       NaN  45.000000        NaN  6000.000000              NaN         NaN
