@@ -1,6 +1,7 @@
 Name,Age,Department,Salary,Email,Join_Date
 Alice,25,hr,5000,alice@gmail.com,2023-01-12
 Bob,20,it,6000,bob@yahoo.com,2022-03-05
-Charlie,30,finance,5292,charlie@company.org,2021-07-20
+Charlie,30,finance,5212,charlie@company.org,2021-07-20
 Dave,30,marketing,4500,dave@hotmail.com,2024-02-01
 Eve,45,hr,5500,eve@outlook.com,2023-11-15
+Fred,23,tech,4800,freddy@gmail.com,2023-08-10
